@@ -1,0 +1,26 @@
+{
+  "experiment": "max_iters_500",
+  "num_envs": 4096,
+  "max_iters": 500,
+  "seed": 1,
+  "elapsed_seconds": 2199.7640442848206,
+  "mean_reward": 1242.0191650390625,
+  "final_step": 499,
+  "checkpoint": "model_499.pt",
+  "reward_weights": {
+    "box_target": 8.0,
+    "gripper_box": 4.0,
+    "no_floor_collision": 0.25,
+    "robot_target_qpos": 0.3
+  },
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "playground": "0.1.0",
+    "jax": "0.6.2",
+    "mujoco": "3.5.0",
+    "mujoco-mjx": "3.5.0",
+    "rsl-rl-lib": "6.1.0"
+  },
+  "sr": 8,
+  "episodes": 10
+}

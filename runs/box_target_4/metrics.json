@@ -1,0 +1,42 @@
+{
+  "experiment": "box_target_4_resume750_frequent1",
+  "hardware": "NVIDIA GeForce RTX 5060 Ti",
+  "platform": "Docker Desktop WSL2 / RTX",
+  "smoke": false,
+  "num_envs": 4096,
+  "max_iters": 1001,
+  "seed": 1,
+  "elapsed_seconds": 627.8874781131744,
+  "mean_reward": 906.5189208984375,
+  "final_step": 1000,
+  "checkpoint": "model_1000.pt",
+  "reward_weights": {
+    "box_target": 4.0,
+    "gripper_box": 4.0,
+    "no_floor_collision": 0.25,
+    "robot_target_qpos": 0.3
+  },
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "playground": "0.1.0",
+    "jax": "0.6.2",
+    "jaxlib": "0.6.2",
+    "mujoco": "3.5.0",
+    "mujoco-mjx": "3.5.0",
+    "rsl-rl-lib": "6.1.0",
+    "brax": "0.12.5",
+    "flax": "0.10.6",
+    "numpy": "2.2.6",
+    "orbax-checkpoint": "0.11.22"
+  },
+  "sr": 9,
+  "resumed_from_step": 750,
+  "initial_hardware": "RTX 5060 Ti",
+  "local_iterations": 250,
+  "initial_iterations": 751,
+  "elapsed_seconds_scope": "RTX continuation only; prior segments interrupted by nonfinite rewards",
+  "rollout_reinitialized": true,
+  "original_experiment": "box_target_4",
+  "checkpoint_save_interval": 1,
+  "episodes": 10
+}
